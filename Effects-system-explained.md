@@ -55,7 +55,7 @@ multiplier = multiplier.plusEffectsOf(
 
 - `Decimal.prototype.timesEffectsOf` - adds a **Decimal** prduct of **Decimal** or **Number** effects passed into it to the Decimal called on.
 ```js
-multiplier = multiplier.plusEffectsOf(
+multiplier = multiplier.timesEffectsOf(
   effect1,
   effect2
 );
