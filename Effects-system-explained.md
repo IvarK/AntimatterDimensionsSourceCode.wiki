@@ -61,6 +61,28 @@ multiplier = multiplier.timesEffectsOf(
 );
 ```
 
+### Conditional effect application ###
+
+Let's say, you are calculating ND multiplier, and you need to apply Achievement 23 to ND 8 only, and Achievement 34 to ND < 8 only. The obvious way would be
+
+```js
+if (tier === 8) {
+  multiplier = multiplier.timesEffectsOf(Achievement(23));
+}
+if (tier !== 8) {
+  multiplier = multiplier.timesEffectsOf(Achievement(34));
+}
+```
+
+Looks *meh*, isn't it? Good thing that Effects system ignores `null` and `undefined` values passed in effect chains, so this code can be simplified:
+
+```js
+multiplier = multiplier.timesEffectsOf(
+    tier === 8 ? Achievement(23) : null,
+    tier !== 8 ? Achievement(34) : null
+)
+```
+
 ### Selecting one effect of many ###
 
 Let's say, you need to find the biggest possible amount of starting antimatter. You have `Perk(51)`, `Achievement(21)` and other effects which offer different starting AM amount. And you want to default to 10 if none of the effects are applicable. In this case there is a `Effects.max` function available which does just that:
