@@ -27,7 +27,7 @@ effect4.applyEffect(v => multiplier *= v);
 effect5.applyEffect(v => multiplier *= v);
 ```
 
-And here we go with boilerplate again. To battle this one, we have a set of effect application functions. They are:
+And here we go with boilerplate again. To battle this one, we have a set of effect application functions:
 
 - `Effects.sum` - returns a **Number** sum of **Number** effects passed into it. If none of passed effects is applicable, defaults to 0.
 ```js
