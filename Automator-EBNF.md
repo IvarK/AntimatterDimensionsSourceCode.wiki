@@ -5,7 +5,7 @@ Paste into "Edit Grammar" and then switch to "View Diagram"
 
 ```
 Script ::= Line*
-Line ::= ( Expression | Comment | "" ) "\n"
+Line ::= ( Expression | Comment | Whitespace ) "\n"
 Expression ::= Buy | Wait | If | Unlock | Start | Change | Toggle | Respec | Eternity | Stop | Load | Notify | VarDeclaration
 
 Buy ::= "BUY" ( BuyStudy | BuyTT )
@@ -57,4 +57,5 @@ String ::= '"' Text '"'
 
 Comment ::= "//" Text
 Text ::= Character*
+Whitespace ::= " "*
 ```
