@@ -5,7 +5,7 @@
 4. Record for the time required
 5. Export the profile session
 
-![](https://cdn.discordapp.com/attachments/472739223087218698/494229195313119243/unknown.png)
+![](https://i.imgur.com/BPTnpFP.png)
 
 ## How to record a Memory profile session (Chrome):
 1. Press F12
@@ -20,4 +20,4 @@
 10. Press Save to export snapshot
 11. Attach both snapshots to report
 
-![](https://cdn.discordapp.com/attachments/472739223087218698/494229325449658388/unknown.png)
+![](https://i.imgur.com/VFXvYFK.png)
