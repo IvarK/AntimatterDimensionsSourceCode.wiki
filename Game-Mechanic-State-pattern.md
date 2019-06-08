@@ -47,9 +47,7 @@ NormalChallengeState.index = mapGameData(
 );
 
 // 4. Accessor function
-function NormalChallenge(id) {
-  return NormalChallengeState.index[id];
-}
+const NormalChallenge = id => NormalChallengeState.index[id];
 
 // 5. Additional method or getter declaration for accessor function
 Object.defineProperty(NormalChallenge, "current", {
