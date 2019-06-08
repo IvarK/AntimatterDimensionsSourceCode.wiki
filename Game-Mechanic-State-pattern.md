@@ -47,6 +47,10 @@ NormalChallengeState.index = mapGameData(
 );
 
 // 4. Accessor function
+/**
+ * @param {number} id
+ * @returns {NormalChallengeState}
+ */
 const NormalChallenge = id => NormalChallengeState.index[id];
 
 // 5. Additional method or getter declaration for accessor function
@@ -58,6 +62,7 @@ Object.defineProperty(NormalChallenge, "current", {
 
 // 6. Collection object
 const NormalChallenges = {
+  /** @type {NormalChallengeState[]} */
   all: NormalChallengeState.index.compact(),
   completeAll() {
     for (const challenge of NormalChallenges.all) challenge.complete();
