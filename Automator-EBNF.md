@@ -7,7 +7,7 @@ The 'Preset' terminal is encoded as `'preset' ( ' ' | '\t' )+ [^\s#/]*`, even th
 Script ::= Block
 Block ::= Command ( EOL Command )*
 
-Command ::= AutoCommand | BlackHoleCommand | DefineCommand | IfCommand | PauseTimeCommand | PrestigeCommand | StartDilationCommand | StartECCommand | StoreTimeCommand | StudiesBuyCommand | StudiesLoadCommand | StudiesRespecCommand | TTCommand | UnlockDilationCommand | UnlockECCommand | WhileCommand
+Command ::= AutoCommand | BlackHoleCommand | DefineCommand | PauseTimeCommand | PrestigeCommand | StartDilationCommand | StartECCommand | StoreTimeCommand | StudiesBuyCommand | StudiesLoadCommand | StudiesRespecCommand | TTCommand | UnlockDilationCommand | UnlockECCommand | WaitCommand | UntilCommand | WhileCommand | IfCommand
 
 AutoCommand ::= Auto PrestigeEvent ( On | Off | Duration | XHighestAmount | CurrencyAmount )
 BlackHoleCommand ::= BlackHole ( On | Off )
