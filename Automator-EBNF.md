@@ -5,7 +5,7 @@ The 'Preset' terminal is encoded as `'preset' ( ' ' | '\t' )+ [^\s#/]*`, even th
 
 ```
 Script ::= Block
-Block ::= Command ( EOL Command )*
+Block ::= EOL? Command ( EOL Command )* EOL?
 
 Command ::= AutoCommand | BlackHoleCommand | DefineCommand | PauseTimeCommand | PrestigeCommand | StartDilationCommand | StartECCommand | StoreTimeCommand | StudiesBuyCommand | StudiesLoadCommand | StudiesRespecCommand | TTCommand | UnlockDilationCommand | UnlockECCommand | WaitCommand | UntilCommand | WhileCommand | IfCommand
 
