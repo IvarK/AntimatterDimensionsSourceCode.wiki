@@ -14,5 +14,5 @@ CSS:
     - c- for all other building blocks. Note that these classes contain no layout stuff (width and height are not layout stuff, so put them here)
     - l- for layouting c- components. The most usual stuff is display, flex-direction, margin, padding
     - t- for themes (see below)
-3. I've implemented theming via classes instead of loading additional CSS files. Basically, when theme Theme Name is active, a class t-theme-name is added to the body. So, because of that, all theming is now done in the main CSS file near themed component (ex. .t-inverted-metro .c-primary-btn { /* stuff */ }). Secret themes are t-s1 to t-s8.
+3. I've implemented theming via classes instead of loading additional CSS files. Basically, when theme Theme Name is active, a class t-theme-name is added to the body. So, because of that, all theming is now done in the main CSS file near themed component (ex. .t-inverted-metro .c-primary-btn { /* stuff */ }). Secret themes are t-s1 to t-s11.
 4. I'm using regions to structure BEM section, so I highly recommend using your editor's folding feature to have a better view over CSS file.
