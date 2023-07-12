@@ -1,3 +1,0 @@
-- `description` can be either static or dynamic: if you want it to be recalculated each frame, just change it to arrow function (see TS32 for dynamic description example).
-- if you want a thing to show Currently with its current effect - just add `formatEffect` with formatting function (see TS41 for an example)
-- `cap` can be added to anything that has `effect`, it will be applied automatically in every usage, and in most cases Currently labels will automatically become Capped upon reaching cap (see TS71 for an example).
