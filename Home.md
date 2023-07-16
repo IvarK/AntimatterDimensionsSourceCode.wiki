@@ -1,1 +1,1 @@
-Welcome to the HahaSlabWontGetHere wiki!
+Welcome to the Antimatter Dimensions wiki!
