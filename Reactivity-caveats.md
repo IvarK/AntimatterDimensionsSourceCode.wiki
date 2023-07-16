@@ -1,4 +1,5 @@
 Q: What's the deal with the `update` functions? Why not use Vuex or directly dump the player object into data?
+
 A: We did try that, and it backfired. When we did put the player object (PO) directly into vue data, Vue reactified every property (of every property of every property of every property, you get the idea) of the PO. Reactifying an object allows Vue to watch changing properties and only update the view if changes actually happen (assigning the same value results in no-op). The drawback is a (really small, but not in our case) overhead both in memory and performance for every property (of every property, you remember, right?). You can read more here: https://v2.vuejs.org/v2/guide/reactivity.html
 Given that, PO is a really terrible target for reactifying for several reasons:
 1. PO is really huge - it contains dozens (hundreds even?) of properties that are only used in calculations and not in the view itself
