@@ -22,4 +22,6 @@ Now that you have a copy of the AD source code in your GitHub account, you can f
 
 Once you're in to GitHub Desktop, you should see a semi-similar screen to [this](https://i.imgur.com/Fe5yz8W.png). Since we want to clone into your new fork of the repository, go to File in the top left and then click Clone Repository. You should see a screen with a few different options, but ideally, you'll see `[yourGithubName]/AntimatterDimensionsSourceCode` on the first screen you see. Go ahead and select that, then click Clone. This puts the code on your computer for you to use. Follow the instructions after that and now you have a usable fork on your machine to modify AD!
 
+At this stage, it is 100% worth checking out [this wiki entry](https://github.com/IvarK/AntimatterDimensionsSourceCode/wiki/How-to-git-gud%3F) by Razenpok for a more detailed introduction to setting up AD for contributions or modifications.
+
 Whenever you make changes to this copy of code, you'll see a summary of your changes on GitHub Desktop, which you can then commit to your fork on GitHub for others to see your code.
